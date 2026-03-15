@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>High School Athletics</title>
+
+<style>
+body{
+font-family:Arial, Helvetica, sans-serif;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#1e3a5f;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#16304d;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+.container{
+padding:20px;
+max-width:1100px;
+margin:auto;
+}
+
+.card{
+background:white;
+padding:20px;
+margin:15px 0;
+border-radius:10px;
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+footer{
+background:#1e3a5f;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+
+.team-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+}
+
+.team{
+background:#eef2f7;
+padding:15px;
+border-radius:8px;
+text-align:center;
+}
+
+.team a{
+text-decoration:none;
+color:#1e3a5f;
+font-weight:bold;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:10px;
+}
+
+th,td{
+border-bottom:1px solid #ddd;
+padding:8px;
+text-align:left;
+}
+
+th{
+background:#eef2f7;
+}
+
+.section-title{
+margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>High School Athletics</h1>
+<p>Official Athletics Website</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#teams">Teams</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="container" id="home">
+<div class="card">
+<h2>Welcome to Our Athletics Program</h2>
+<p>This is the official athletics site where you can view team rosters, schedules, game results, and news for every sport.</p>
+</div>
+</div>
+
+<div class="container" id="teams">
+<div class="card">
+<h2>Sports Teams</h2>
+
+<div class="team-grid">
+<div class="team"><a href="#baseball">Baseball</a></div>
+<div class="team"><a href="#basketball">Basketball</a></div>
+<div class="team"><a href="#football">Football</a></div>
+<div class="team"><a href="#volleyball">Volleyball</a></div>
+<div class="team"><a href="#soccer">Soccer</a></div>
+<div class="team"><a href="#track">Track & Field</a></div>
+</div>
+
+</div>
+</div>
+
+<!-- BASEBALL -->
+
+<div class="container" id="baseball">
+<div class="card">
+
+<h2>Baseball</h2>
+
+<h3 class="section-title">Roster</h3>
+
+<table>
+<tr>
+<th>#</th>
+<th>Name</th>
+<th>Position</th>
+<th>Grade</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>John Smith</td>
+<td>Pitcher</td>
+<td>12</td>
+</tr>
+
+<tr>
+<td>7</td>
+<td>Mike Johnson</td>
+<td>Shortstop</td>
+<td>11</td>
+</tr>
+</table>
+
+<h3 class="section-title">Schedule</h3>
+
+<table>
+<tr>
+<th>Date</th>
+<th>Opponent</th>
+<th>Location</th>
+</tr>
+
+<tr>
+<td>Apr 3</td>
+<td>Central High</td>
+<td>Home</td>
+</tr>
+
+<tr>
+<td>Apr 8</td>
+<td>West High</td>
+<td>Away</td>
+</tr>
+</table>
+
+<h3 class="section-title">News</h3>
+
+<p>The baseball team opens its season next week. Check back for game results and player highlights.</p>
+
+</div>
+</div>
+
+<!-- VOLLEYBALL -->
+
+<div class="container" id="volleyball">
+<div class="card">
+
+<h2>Volleyball</h2>
+
+<h3 class="section-title">Roster</h3>
+
+<table>
+<tr>
+<th>#</th>
+<th>Name</th>
+<th>Position</th>
+<th>Grade</th>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Sarah Lee</td>
+<td>Setter</td>
+<td>12</td>
+</tr>
+
+<tr>
+<td>10</td>
+<td>Emma Davis</td>
+<td>Outside Hitter</td>
+<td>11</td>
+</tr>
+</table>
+
+<h3 class="section-title">Schedule</h3>
+
+<table>
+<tr>
+<th>Date</th>
+<th>Opponent</th>
+<th>Location</th>
+</tr>
+
+<tr>
+<td>Sept 10</td>
+<td>East High</td>
+<td>Home</td>
+</tr>
+
+<tr>
+<td>Sept 15</td>
+<td>North High</td>
+<td>Away</td>
+</tr>
+</table>
+
+<h3 class="section-title">News</h3>
+
+<p>The volleyball team is preparing for their upcoming tournament this month.</p>
+
+</div>
+</div>
+
+<!-- FOOTBALL -->
+
+<div class="container" id="football">
+<div class="card">
+
+<h2>Football</h2>
+
+<h3 class="section-title">Roster</h3>
+
+<table>
+<tr>
+<th>#</th>
+<th>Name</th>
+<th>Position</th>
+<th>Grade</th>
+</tr>
+
+<tr>
+<td>12</td>
+<td>David Wilson</td>
+<td>Quarterback</td>
+<td>12</td>
+</tr>
+
+<tr>
+<td>22</td>
+<td>Chris Brown</td>
+<td>Running Back</td>
+<td>11</td>
+</tr>
+</table>
+
+<h3 class="section-title">Schedule</h3>
+
+<table>
+<tr>
+<th>Date</th>
+<th>Opponent</th>
+<th>Location</th>
+</tr>
+
+<tr>
+<td>Sept 5</td>
+<td>Central High</td>
+<td>Home</td>
+</tr>
+
+<tr>
+<td>Sept 12</td>
+<td>West High</td>
+<td>Away</td>
+</tr>
+</table>
+
+<h3 class="section-title">News</h3>
+
+<p>The football team begins preseason training this summer.</p>
+
+</div>
+</div>
+
+<div class="container" id="contact">
+<div class="card">
+
+<h2>Contact Athletics Department</h2>
+
+<p>Email: athletics@school.edu</p>
+<p>Phone: (555) 555-5555</p>
+
+</div>
+</div>
+
+<footer>
+<p>© 2026 High School Athletics</p>
+</footer>
+
+</body>
+</html>
